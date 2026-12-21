@@ -8,10 +8,10 @@ from concurrent.futures import ThreadPoolExecutor
 import pymupdf
 from dotenv import load_dotenv
 from openai import OpenAI
-from catalog_checkpoint import digest, read_checkpoint, response_text, run_extraction
+from .catalog_checkpoint import digest, read_checkpoint, response_text, run_extraction
 
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 
 BATCH_SIZE = 3
 MODEL_NAME = "Qwen/Qwen3-30B-A3B-Instruct-2507"

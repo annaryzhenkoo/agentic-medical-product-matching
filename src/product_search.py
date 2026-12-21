@@ -118,7 +118,7 @@ class ProductSearchService:
         # Serialize cache misses so simultaneous identical queries only incur one charge.
         with self._query_lock:
             if text not in self._queries:
-                from normalize_hospital_products import normalize
+                from .pipeline.normalize_hospital_products import normalize
 
                 client = self._client if self._client is not None else get_client()
                 rows = {"request": {"Artikelbezeichnung": text}}

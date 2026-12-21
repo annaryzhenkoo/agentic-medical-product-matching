@@ -4,10 +4,9 @@ A local Streamlit workspace for preliminary hospital procurement review. Buyers 
 
 ## Install
 
-Use [uv](https://docs.astral.sh/uv/) from this directory. Python 3.14 and the direct dependency versions are specified in the project files. Dependency installation requires access to a package index or a populated cache. This snapshot has no lockfile. Resolve it once and retain the generated lockfile for subsequent installations.
+Use [uv](https://docs.astral.sh/uv/) from the project root to install the dependencies pinned in `uv.lock`. The project uses Python 3.14. Installation requires access to a package index or a populated cache.
 
 ```sh
-uv lock
 uv sync --locked
 ```
 

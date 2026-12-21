@@ -18,7 +18,7 @@ def launch(*, offline: bool, regenerate=False) -> int:
                   "uv run python run_online.py again.", file=sys.stderr)
             return 1
         try:
-            from prepare_catalog import prepare
+            from .pipeline.prepare_catalog import prepare
             prepare(regenerate=regenerate)
         except Exception as exc:
             print(f"Catalog preparation failed ({type(exc).__name__}): {exc}", file=sys.stderr)

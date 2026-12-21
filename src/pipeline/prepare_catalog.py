@@ -7,15 +7,17 @@ from uuid import UUID, uuid4
 
 from filelock import FileLock
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / "generated"
 INPUTS = (
     "suppliers_data/product_catalog_01.pdf", "suppliers_data/product_catalog_02.pdf",
     "hospital_data/sample-challenge-v01.xlsx", "configs/bm25_field_attributes.json",
-    "article_enrichment_prompt.md", "normalization_prompt.md", "query_normalization_prompt.md",
-    "extract_article_numbers.py", "enrich_articles.py", "catalog_checkpoint.py", "normalize_products.py",
-    "normalize_hospital_products.py", "src/normalization_common.py", "src/hospital_query.py",
-    "src/query_representation.py", "src/product_representation.py", "prepare_catalog.py",
+    "prompts/article_enrichment_prompt.md", "prompts/normalization_prompt.md", "prompts/query_normalization_prompt.md",
+    "src/pipeline/extract_article_numbers.py", "src/pipeline/enrich_articles.py",
+    "src/pipeline/catalog_checkpoint.py", "src/pipeline/normalize_products.py",
+    "src/pipeline/normalize_hospital_products.py", "src/pipeline/prepare_catalog.py",
+    "src/normalization_common.py", "src/hospital_query.py",
+    "src/query_representation.py", "src/product_representation.py",
 )
 ARTIFACTS = ("article_numbers.json", "article_numbers_supplier_02.json", "raw_products.json",
              "normalized_products.json", "normalized_hospital_products.json")
@@ -34,10 +36,10 @@ def compatible(inputs):
 
 
 def generate(stage, checkpoints, inputs):
-    from extract_article_numbers import discover
-    from enrich_articles import SUPPLIERS, extract
-    from normalize_products import normalize_products
-    from normalize_hospital_products import INPUT, normalize, read_inputs
+    from .extract_article_numbers import discover
+    from .enrich_articles import SUPPLIERS, extract
+    from .normalize_products import normalize_products
+    from .normalize_hospital_products import INPUT, normalize, read_inputs
     from src.normalization_common import get_client
     from src.product_search import ProductSearchService
 

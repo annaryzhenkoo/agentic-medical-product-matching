@@ -7,9 +7,9 @@ from src.normalization_common import (
 )
 from src.query_representation import validate_records
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "hospital_data/sample-challenge-v01.xlsx"
-PROMPT = ROOT / "query_normalization_prompt.md"
+PROMPT = ROOT / "prompts/query_normalization_prompt.md"
 
 
 def read_inputs(path):

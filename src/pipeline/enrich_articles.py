@@ -8,12 +8,12 @@ from concurrent.futures import ThreadPoolExecutor
 import pymupdf
 from dotenv import load_dotenv
 from openai import OpenAI
-from catalog_checkpoint import digest, read_checkpoint, response_text, run_extraction
+from .catalog_checkpoint import digest, read_checkpoint, response_text, run_extraction
 
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 
-PROMPT_PATH = BASE_DIR / "article_enrichment_prompt.md"
+PROMPT_PATH = BASE_DIR / "prompts/article_enrichment_prompt.md"
 
 MODEL_NAME = "Qwen/Qwen3-30B-A3B-Instruct-2507"
 MAX_WORKERS = 5

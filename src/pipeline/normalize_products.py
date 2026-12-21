@@ -11,9 +11,9 @@ from src.normalization_common import (
 )
 
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 
-PROMPT_PATH = BASE_DIR / "normalization_prompt.md"
+PROMPT_PATH = BASE_DIR / "prompts/normalization_prompt.md"
 
 MAX_WORKERS = 5
 client = get_client()
