@@ -1,0 +1,18 @@
+{
+  "name": "bm25_field_attributes",
+  "products_path": "generated/normalized_products.json",
+  "product_representation": "important",
+  "query_representation": "normalized",
+  "normalized_queries_path": "generated/normalized_hospital_products.json",
+  "retrieval_methods": [
+    "bm25"
+  ],
+  "bm25_normalize_numbers": true,
+  "bm25_stemming": "german",
+  "bm25_ngram_range": [
+    1,
+    2
+  ],
+  "bm25_token_mode": "attributes",
+  "top_k": 10
+}

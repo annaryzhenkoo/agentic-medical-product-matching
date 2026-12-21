@@ -1,0 +1,1002 @@
+{
+  "41": {
+    "article_number": "4616014",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      17
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table for a 10 ml Omnifix® NRFit® syringe with Steck-Ansatz.",
+        "product_name": "Omnifix® NRFit® Dreiteilige Einmalspritze mit NRFit®-Steck-Ansatz",
+        "product_line": "Omnifix® NRFit®",
+        "attributes": {
+          "Größe": "10 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "0.5 ml",
+          "VE* / Karton": "100 Stück",
+          "PZN**": "12657774",
+          "Art.-Nr.": "4616014"
+        },
+        "pdf_page": 17
+      }
+    ],
+    "status": "VALID"
+  },
+  "45": {
+    "article_number": "4617014",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      17
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table for a 10 ml Omnifix® NRFit® syringe with Lock-Ansatz.",
+        "product_name": "Omnifix® NRFit® Dreiteilige Einmalspritze mit NRFit®-Lock-Ansatz",
+        "product_line": "Omnifix® NRFit®",
+        "attributes": {
+          "Größe": "10 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "0.5 ml",
+          "VE* / Karton": "100 Stück",
+          "PZN**": "12657805",
+          "Art.-Nr.": "4617014"
+        },
+        "pdf_page": 17
+      }
+    ],
+    "status": "VALID"
+  },
+  "208": {
+    "article_number": "300912",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      13,
+      19
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz",
+        "product_line": "BD Plastipak™",
+        "attributes": {
+          "Volumen": "10 ml",
+          "Ansatz": "zentrisch",
+          "Graduierung": "unterteilt in 0,2 ml",
+          "VE / UK": "100 / 400"
+        },
+        "pdf_page": 13
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD PLASTIPAK LUERLOK ZENTR",
+        "product_line": "BD PLASTIPAK",
+        "attributes": {
+          "Menge und Einheit": "100X10 ML",
+          "Volumen": "10 ml",
+          "Anschluss": "Luer-Lock",
+          "Konstruktion": "Zentr",
+          "Steril": "Ja"
+        },
+        "pdf_page": 19
+      }
+    ],
+    "status": "VALID"
+  },
+  "11": {
+    "article_number": "4616103V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      8
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with corresponding attributes.",
+        "product_name": "Omnifix® Luer Solo",
+        "product_line": "Omnifix® Luer Solo",
+        "attributes": {
+          "Größe": "10 ml, nutzbar bis 12 ml",
+          "Konus": "Exzentrisch",
+          "Graduierung": "0,5 ml",
+          "VE/ Karton": "12 x 100 Stück",
+          "PZN": "00569964",
+          "HiMiV": "03.29.01.1060"
+        },
+        "pdf_page": 8
+      }
+    ],
+    "status": "VALID"
+  },
+  "185": {
+    "article_number": "309110",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      8,
+      21
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with associated attributes.",
+        "product_name": "BD Discardit™ II Spritze",
+        "product_line": "BD Discardit™ II Spritzen",
+        "attributes": {
+          "Volumen": "10 ml",
+          "Ansatz": "exzentrisch",
+          "Graduierung": "unterteilt in 0,5 ml",
+          "VE / UK": "100 / 1.200"
+        },
+        "pdf_page": 8
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD DISCARDIT II SPRITZE",
+        "product_line": "BD DISCARDIT II",
+        "attributes": {
+          "Menge und Einheit": "100X10 ML",
+          "Pharmazentralnummer": "03626823"
+        },
+        "pdf_page": 21
+      }
+    ],
+    "status": "VALID"
+  },
+  "54": {
+    "article_number": "4608667",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      19
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with complete product information.",
+        "product_name": "Exadoral® Spritzen mit oralem Ansatz",
+        "product_line": "Exadoral®",
+        "attributes": {
+          "Größe": "10 ml",
+          "Konus": "Oraler Ansatz, zentrisch",
+          "Graduierung": "0,50 ml",
+          "VE / Karton": "12 x 100 Stück",
+          "PZN": "09929424",
+          "HiMiV": "03.29.01.1034"
+        },
+        "pdf_page": 19
+      }
+    ],
+    "status": "VALID"
+  },
+  "224": {
+    "article_number": "305219",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      17,
+      20
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Oralspritzen mit BD UniVia-Ansatz, nicht steril",
+        "product_line": "BD Oralspritzen mit BD UniVia-Ansatz",
+        "attributes": {
+          "Volumen": "10 ml",
+          "Ansatz": "zentrisch",
+          "Graduierung": "unterteilt in 0,2 ml",
+          "VE / UK": "100 / 500*"
+        },
+        "pdf_page": 17
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD ORAL SPRITZE 10ML",
+        "product_line": "BD ORAL SPRITZE",
+        "attributes": {
+          "Menge und Einheit": "100X10 ML",
+          "Pharmazentralnummer": "06728671"
+        },
+        "pdf_page": 20
+      }
+    ],
+    "status": "VALID"
+  },
+  "3": {
+    "article_number": "4606728V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      6
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Injekt® Luer Lock Solo",
+        "product_line": "Injekt® Luer Lock Solo",
+        "attributes": {
+          "Größe": "10 ml, nutzbar bis 12 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "Schwarze, wischfeste Graduierung",
+          "VE / Karton": "12 x 100 Stück",
+          "PZN": "00611005",
+          "HiMiV": "03.29.01.1052",
+          "Material": "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+          "Steril": "Einzeln steril verpackt",
+          "Packung": "Packung zu 100 Stück",
+          "Anschluss": "Luer-Lock",
+          "Kolbenstopp": "Integrierter Kolbenstopp (1)",
+          "Kolbenstange": "Mit grüner Kolbenstange",
+          "Transparenz": "Hochtransparenter Zylinder",
+          "Über Nennvolumen hinaus verlängerte Skala": "Ja",
+          "Nicht hergestellt mit": "Silikonöl, Bisphenol A, Latex, DEHP und PVC"
+        },
+        "pdf_page": 6
+      }
+    ],
+    "status": "VALID"
+  },
+  "202": {
+    "article_number": "303219",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      12,
+      20
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with associated attributes.",
+        "product_name": "BD Emerald™ Spitzen mit Luer-Ansatz",
+        "product_line": "BD Emerald™",
+        "attributes": {
+          "Volumen": "10 ml",
+          "Ansatz": "exzentrisch",
+          "Graduierung": "unterteilt in 0,2 ml",
+          "VE / UK": "100 / 1.200"
+        },
+        "pdf_page": 12
+      },
+      {
+        "status": "UNCERTAIN",
+        "reason": "No valid extraction returned",
+        "attributes": {},
+        "pdf_page": 20
+      }
+    ],
+    "status": "VALID"
+  },
+  "201": {
+    "article_number": "307736",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      12,
+      21
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with associated attributes.",
+        "product_name": "BD Emerald™ Spitzen mit Luer-Ansatz",
+        "product_line": "BD Emerald™",
+        "attributes": {
+          "Volumen": "10 ml",
+          "Ansatz": "zentrisch",
+          "Graduierung": "unterteilt in 0,2 ml",
+          "VE / UK": "100 / 1.200"
+        },
+        "pdf_page": 12
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD EMERALD SPRITZE 10ML",
+        "product_line": "BD EMERALD SPRITZE",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Pharmazentralnummer": "04550944"
+        },
+        "pdf_page": 21
+      }
+    ],
+    "status": "VALID"
+  },
+  "93": {
+    "article_number": "4657527B",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      26
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Sterican® 21 G x 1 ½ \"",
+        "product_line": "Sterican®",
+        "attributes": {
+          "Gauge x Länge (inch)": "21 G x 1 ½ \"",
+          "AD* x Länge (mm)": "0,80 mm x 40 mm",
+          "ø ID**": "0,58 mm",
+          "Schliff": "Langschliff",
+          "VE*** / Karton": "40 x 100 Stück",
+          "PZN****": "18746527"
+        },
+        "pdf_page": 26
+      }
+    ],
+    "status": "VALID"
+  },
+  "172": {
+    "article_number": "304432",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      6,
+      20
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Microlance™ Injektionskanülen",
+        "product_line": "BD Microlance™",
+        "attributes": {
+          "Größe": "21 G 1 1/2\" – Nr. 2",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "40",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "100 / 5.000"
+        },
+        "pdf_page": 6
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD MICROL 21G KAN 1 1/2",
+        "product_line": "BD MICROL",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Pharmazentralnummer": "03086930"
+        },
+        "pdf_page": 20
+      }
+    ],
+    "status": "VALID"
+  },
+  "155": {
+    "article_number": "305895",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      4,
+      20
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Eclipse™ Sicherheitsinjektionskanüle mit SmartSlip™-Technologie",
+        "product_line": "BD Eclipse™ Sicherheitsinjektionskanülen mit SmartSlip™-Technologie",
+        "attributes": {
+          "Größe": "21 G 1 1/2\"",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "40",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "100 / 1.200"
+        },
+        "pdf_page": 4
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD ECLIPSE SICHER21G 1 1/2",
+        "product_line": "BD ECLIPSE SICHER",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Pharmazentralnummer": "04219652"
+        },
+        "pdf_page": 20
+      }
+    ],
+    "status": "VALID"
+  },
+  "125": {
+    "article_number": "4670045S-01",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      28
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Sterican® Safety Einmalkanülen",
+        "product_line": "Sterican® Safety",
+        "attributes": {
+          "Gauge x Länge (inch)": "21 G x 1 ½ “",
+          "AD* x Länge (mm)": "0,80 x 40 mm",
+          "ID**": "0,57 mm",
+          "Schliff": "Langschliff",
+          "VE*** / Karton": "10 x 100 Stück",
+          "PZN****": "13353906",
+          "HiMiV": "03.99.99.1032"
+        },
+        "pdf_page": 28
+      }
+    ],
+    "status": "VALID"
+  },
+  "163": {
+    "article_number": "305917",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      5,
+      21
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD SafetyGlide™ Sicherheitsinjektionskanüle mit Activation-Assist™-Technologie",
+        "product_line": "BD SafetyGlide™",
+        "attributes": {
+          "Größe": "21 G 1 1/2\"",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "40",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "50 / 500",
+          "Steril": "Sterile Einzelverpackung, Einmalgebrauch"
+        },
+        "pdf_page": 5
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD SAFETY GL KAN 21G1 1/2",
+        "product_line": "BD SAFETY GL KAN",
+        "attributes": {
+          "Menge und Einheit": "50 ST",
+          "Pharmazentralnummer": "08848149"
+        },
+        "pdf_page": 21
+      }
+    ],
+    "status": "VALID"
+  },
+  "171": {
+    "article_number": "301155",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      6,
+      19
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Microlance™ Injektionskanülen",
+        "product_line": "BD Microlance™",
+        "attributes": {
+          "Größe": "21 G 2\"",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "50",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "100 / 5.000"
+        },
+        "pdf_page": 6
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD MICROL 21G KAN 2",
+        "product_line": "BD MICROL",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Größe": "21G",
+          "Länge": "2\"",
+          "Typ": "Kanüle"
+        },
+        "pdf_page": 19
+      }
+    ],
+    "status": "VALID"
+  },
+  "92": {
+    "article_number": "4657543B",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      26
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Sterican® 21 G x 1 \"",
+        "product_line": "Sterican®",
+        "attributes": {
+          "Gauge x Länge (inch)": "21 G x 1 \"",
+          "AD* x Länge (mm)": "0,80 mm x 25 mm",
+          "ø ID**": "0,58 mm",
+          "Schliff": "Langschliff",
+          "VE*** / Karton": "40 x 100 Stück",
+          "PZN****": "18746510"
+        },
+        "pdf_page": 26
+      }
+    ],
+    "status": "VALID"
+  },
+  "94": {
+    "article_number": "4665503B",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      26
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Sterican® 21 G x 2 \"",
+        "product_line": "Sterican®",
+        "attributes": {
+          "Gauge x Länge (inch)": "21 G x 2 \"",
+          "AD* x Länge (mm)": "0,80 mm x 50 mm",
+          "ø ID**": "0,58 mm",
+          "Schliff": "Langschliff",
+          "VE*** / Karton": "30 x 100 Stück",
+          "PZN****": "18746533"
+        },
+        "pdf_page": 26
+      }
+    ],
+    "status": "VALID"
+  },
+  "174": {
+    "article_number": "304434",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      6,
+      20
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Microlance™ Injektionskanülen",
+        "product_line": "BD Microlance™",
+        "attributes": {
+          "Größe": "21 G 5/8\"",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "16",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "100 / 5.000"
+        },
+        "pdf_page": 6
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD MICROL 21G 5/8 SONDERKA",
+        "product_line": "BD MICROL",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Pharmazentralnummer": "07664074"
+        },
+        "pdf_page": 20
+      }
+    ],
+    "status": "VALID"
+  },
+  "173": {
+    "article_number": "301156",
+    "supplier": "BD",
+    "source_document": "product_catalog_02.pdf",
+    "source_pages": [
+      6,
+      19
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD Microlance™ Injektionskanülen",
+        "product_line": "BD Microlance™",
+        "attributes": {
+          "Größe": "21 G 1\"",
+          "Außendurchmesser (mm)": "0,8",
+          "Länge (mm)": "25",
+          "Wandstärke": "dünnwandig",
+          "Farbcode": "grün",
+          "VE / UK": "100 / 5.000"
+        },
+        "pdf_page": 6
+      },
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "BD MICROL 21G 1 SONDERKANU",
+        "product_line": "BD MICROL",
+        "attributes": {
+          "Menge und Einheit": "100 ST",
+          "Größe": "21G",
+          "Länge": "1\"",
+          "Typ": "Sonderkanüle"
+        },
+        "pdf_page": 19
+      }
+    ],
+    "status": "VALID"
+  },
+  "1": {
+    "article_number": "4606701V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      6
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Injekt® Luer Lock Solo",
+        "product_line": "Injekt® Luer Lock Solo",
+        "attributes": {
+          "Größe": "2 ml, nutzbar bis 3 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "Schwarze, wischfeste Graduierung",
+          "VE / Karton": "25 x 100 Stück",
+          "PZN": "00610968",
+          "HiMiV": "03.29.01.1050",
+          "Material": "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+          "Steril": "Einzeln steril verpackt",
+          "Packung": "Packung zu 100 Stück",
+          "Anschluss": "Luer-Lock",
+          "Kolbenstopp": "Integrierter Kolbenstopp (1)",
+          "Kolbenstange": "Mit grüner Kolbenstange",
+          "Transparenz": "Hochtransparenter Zylinder",
+          "Über Nennvolumen hinaus verlängerte Skala": "Ja",
+          "Nicht hergestellt mit": "Silikonöl, Bisphenol A, Latex, DEHP und PVC"
+        },
+        "pdf_page": 6
+      }
+    ],
+    "status": "VALID"
+  },
+  "2": {
+    "article_number": "4606710V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      6
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Injekt® Luer Lock Solo",
+        "product_line": "Injekt® Luer Lock Solo",
+        "attributes": {
+          "Größe": "5 ml, nutzbar bis 6 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "Schwarze, wischfeste Graduierung",
+          "VE / Karton": "20 x 100 Stück",
+          "PZN": "00610974",
+          "HiMiV": "03.29.01.1051",
+          "Material": "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+          "Steril": "Einzeln steril verpackt",
+          "Packung": "Packung zu 100 Stück",
+          "Anschluss": "Luer-Lock",
+          "Kolbenstopp": "Integrierter Kolbenstopp (1)",
+          "Kolbenstange": "Mit grüner Kolbenstange",
+          "Transparenz": "Hochtransparenter Zylinder",
+          "Über Nennvolumen hinaus verlängerte Skala": "Ja",
+          "Nicht hergestellt mit": "Silikonöl, Bisphenol A, Latex, DEHP und PVC"
+        },
+        "pdf_page": 6
+      }
+    ],
+    "status": "VALID"
+  },
+  "4": {
+    "article_number": "4606736V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      6
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table.",
+        "product_name": "Injekt® Luer Lock Solo",
+        "product_line": "Injekt® Luer Lock Solo",
+        "attributes": {
+          "Größe": "20 ml, nutzbar bis 24 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "Schwarze, wischfeste Graduierung",
+          "VE / Karton": "8 x 100 Stück",
+          "PZN": "00611034",
+          "HiMiV": "03.29.01.1053",
+          "Material": "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+          "Steril": "Einzeln steril verpackt",
+          "Packung": "Packung zu 100 Stück",
+          "Anschluss": "Luer-Lock",
+          "Kolbenstopp": "Integrierter Kolbenstopp (1)",
+          "Kolbenstange": "Mit grüner Kolbenstange",
+          "Transparenz": "Hochtransparenter Zylinder",
+          "Über Nennvolumen hinaus verlängerte Skala": "Ja",
+          "Nicht hergestellt mit": "Silikonöl, Bisphenol A, Latex, DEHP und PVC"
+        },
+        "pdf_page": 6
+      }
+    ],
+    "status": "VALID"
+  },
+  "5": {
+    "article_number": "9166017V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      7
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with complete product details.",
+        "product_name": "Injekt®-F Luer Solo",
+        "product_line": "Injekt®-F",
+        "attributes": {
+          "Größe": "1 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "0,01 ml",
+          "VE / Karton": "18 x 100 Stück",
+          "PZN": "00896456",
+          "HiMiV": "03.29.01.1054",
+          "Produkteigenschaften": [
+            "Mit Spardorn (1)",
+            "0,01 ml Feinskalierung (2)",
+            "Mit grüner Kolbenstange",
+            "Hochtransparenter Zylinder",
+            "Schwarze, wischfeste Graduierung",
+            "Integrierter Kolbenstopp (3)",
+            "Mit Luer-Ansatz",
+            "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+            "Nicht hergestellt mit Silikonöl, Bisphenol A, Latex, DEHP und PVC",
+            "Einzeln steril verpackt",
+            "Packung zu 100 Stück"
+          ],
+          "Anwendervorteile": [
+            "Feinskalierung mit Skaleneinteilung 0,01 ml für präzise Verabreichung von Medikamenten",
+            "Hochtransparenter Zylinder mit schwarzer, wischfester Graduierung und grüner Kolbenstange für eine klare Ablesbarkeit und exakte Dosierung",
+            "Sicherer Kolbenstopp für problemloses Aufziehen bis zum Maximalvolumen",
+            "Reduziertes Totraumvolumen aufgrund des integrierten Spardorns"
+          ]
+        },
+        "pdf_page": 7
+      }
+    ],
+    "status": "VALID"
+  },
+  "6": {
+    "article_number": "9166106V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      7
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with complete product details.",
+        "product_name": "Injekt®-H Luer Solo",
+        "product_line": "Injekt®-H",
+        "attributes": {
+          "Größe": "1 ml",
+          "Konus": "Zentrisch",
+          "Graduierung/Skaleneinteilung": "1 ml = 10.000 I.E. \n0,02 ml = 200 I.E.",
+          "VE / Karton": "18 x 100 Stück",
+          "PZN": "-",
+          "HiMiV": "03.29.01.1056",
+          "Produkteigenschaften": [
+            "Mit Spardorn (1)",
+            "Heparin-Skalierung für 10.000 I.E. in 200-I.E.-Schritten (2) oder 25.000 I.E. in 500-I.E.-Schritten (3)",
+            "Zusätzliche 0,02 ml Skalierung",
+            "Mit grüner Kolbenstange",
+            "Hochtransparenter Zylinder",
+            "Schwarze, wischfeste Graduierung",
+            "Integrierter Kolbenstopp (4)",
+            "Mit Luer-Ansatz",
+            "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+            "Nicht hergestellt mit Silikonöl, Bisphenol A, Latex, DEHP und PVC",
+            "Einzeln steril verpackt",
+            "Packung zu 100 Stück"
+          ],
+          "Anwendervorteile": [
+            "Skaleneinteilung für Heparin 10.000 I.E. / 1 ml oder 25.000 I.E. / 1 ml für präzise Verabreichung des Medikamentes ohne Umrechnen der Dosiermengen",
+            "Hochtransparenter Zylinder mit schwarzer, wischfester Graduierung und grüner Kolbenstange für eine klare Ablesbarkeit und exakte Dosierung",
+            "Sicherer Kolbenstopp für problemloses Aufziehen bis zum Maximalvolumen",
+            "Reduziertes Totraumvolumen aufgrund des integrierten Spardorns"
+          ]
+        },
+        "pdf_page": 7
+      }
+    ],
+    "status": "VALID"
+  },
+  "7": {
+    "article_number": "9166254V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      7
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with complete product details.",
+        "product_name": "Injekt®-H Luer Solo",
+        "product_line": "Injekt®-H",
+        "attributes": {
+          "Größe": "1 ml",
+          "Konus": "Zentrisch",
+          "Graduierung/Skaleneinteilung": "1 ml = 25.000 I.E. \n0,02 ml = 500 I.E.",
+          "VE / Karton": "18 x 100 Stück",
+          "PZN": "-",
+          "HiMiV": "03.29.01.1055",
+          "Produkteigenschaften": [
+            "Mit Spardorn (1)",
+            "Heparin-Skalierung für 10.000 I.E. in 200-I.E.-Schritten (2) oder 25.000 I.E. in 500-I.E.-Schritten (3)",
+            "Zusätzliche 0,02 ml Skalierung",
+            "Mit grüner Kolbenstange",
+            "Hochtransparenter Zylinder",
+            "Schwarze, wischfeste Graduierung",
+            "Integrierter Kolbenstopp (4)",
+            "Mit Luer-Ansatz",
+            "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+            "Nicht hergestellt mit Silikonöl, Bisphenol A, Latex, DEHP und PVC",
+            "Einzeln steril verpackt",
+            "Packung zu 100 Stück"
+          ],
+          "Anwendervorteile": [
+            "Skaleneinteilung für Heparin 10.000 I.E. / 1 ml oder 25.000 I.E. / 1 ml für präzise Verabreichung des Medikamentes ohne Umrechnen der Dosiermengen",
+            "Hochtransparenter Zylinder mit schwarzer, wischfester Graduierung und grüner Kolbenstange für eine klare Ablesbarkeit und exakte Dosierung",
+            "Sicherer Kolbenstopp für problemloses Aufziehen bis zum Maximalvolumen",
+            "Reduziertes Totraumvolumen aufgrund des integrierten Spardorns"
+          ]
+        },
+        "pdf_page": 7
+      }
+    ],
+    "status": "VALID"
+  },
+  "8": {
+    "article_number": "9166297",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      7
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with complete product details.",
+        "product_name": "Injekt®-H Luer Duo",
+        "product_line": "Injekt®-H",
+        "attributes": {
+          "Größe": "1 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "1 ml = 25.000 I.E. \n0,02 ml = 500 I.E.",
+          "VE / Karton": "18 x 100 Stück",
+          "PZN": "-",
+          "HiMiV": "-",
+          "Produkteigenschaften": [
+            "Mit Spardorn (1)",
+            "Heparin-Skalierung für 10.000 I.E. in 200-I.E.-Schritten (2) oder 25.000 I.E. in 500-I.E.-Schritten (3)",
+            "Zusätzliche 0,02 ml Skalierung",
+            "Mit grüner Kolbenstange",
+            "Hochtransparenter Zylinder",
+            "Schwarze, wischfeste Graduierung",
+            "Integrierter Kolbenstopp (4)",
+            "Mit Luer-Ansatz",
+            "Spritzenzylinder aus Polypropylen, Spritzenkolben aus Polyethylen",
+            "Nicht hergestellt mit Silikonöl, Bisphenol A, Latex, DEHP und PVC",
+            "Einzeln steril verpackt",
+            "Packung zu 100 Stück",
+            "Mit beigelegter Sterican®-Kanüle (25 G / 0,5 x 16 mm), gefertigt nach der DIN EN ISO-Norm 7864"
+          ],
+          "Anwendervorteile": [
+            "Skaleneinteilung für Heparin 10.000 I.E. / 1 ml oder 25.000 I.E. / 1 ml für präzise Verabreichung des Medikamentes ohne Umrechnen der Dosiermengen",
+            "Hochtransparenter Zylinder mit schwarzer, wischfester Graduierung und grüner Kolbenstange für eine klare Ablesbarkeit und exakte Dosierung",
+            "Sicherer Kolbenstopp für problemloses Aufziehen bis zum Maximalvolumen",
+            "Reduziertes Totraumvolumen aufgrund des integrierten Spardorns"
+          ],
+          "Standards": [
+            "Gefertigt nach der DIN EN ISO-Norm 7886-1",
+            "Mit beigelegter Sterican®-Kanüle (25 G / 0,5 x 16 mm), gefertigt nach der DIN EN ISO-Norm 7864"
+          ]
+        },
+        "pdf_page": 7
+      }
+    ],
+    "status": "VALID"
+  },
+  "9": {
+    "article_number": "4616025V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      8
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with corresponding attributes.",
+        "product_name": "Omnifix® Luer Solo",
+        "product_line": "Omnifix® Luer Solo",
+        "attributes": {
+          "Größe": "3 ml",
+          "Konus": "Zentrisch",
+          "Graduierung": "0,1 ml",
+          "VE/ Karton": "25 x 100 Stück",
+          "PZN": "06715622",
+          "HiMiV": "03.29.01.1033"
+        },
+        "pdf_page": 8
+      }
+    ],
+    "status": "VALID"
+  },
+  "10": {
+    "article_number": "4616057V",
+    "supplier": "B.Braun",
+    "source_document": "product_catalog_01.pdf",
+    "source_pages": [
+      8
+    ],
+    "extracted_data": [
+      {
+        "status": "VALID",
+        "reason": "Article number explicitly listed in the product table with corresponding attributes.",
+        "product_name": "Omnifix® Luer Solo",
+        "product_line": "Omnifix® Luer Solo",
+        "attributes": {
+          "Größe": "5 ml",
+          "Konus": "Exzentrisch",
+          "Graduierung": "0,2 ml",
+          "VE/ Karton": "20 x 100 Stück",
+          "PZN": "00569958",
+          "HiMiV": "03.29.01.1059"
+        },
+        "pdf_page": 8
+      }
+    ],
+    "status": "VALID"
+  }
+}

@@ -1,0 +1,1162 @@
+[
+  {
+    "hospital_query": "Einmalspritze 10 ml Luer-Lock steril",
+    "ranked": [
+      {
+        "product_id": 41,
+        "rank": 1,
+        "score": 4.652683799195566
+      },
+      {
+        "product_id": 45,
+        "rank": 2,
+        "score": 4.652683799195566
+      },
+      {
+        "product_id": 208,
+        "rank": 3,
+        "score": 4.298145410905333
+      },
+      {
+        "product_id": 11,
+        "rank": 4,
+        "score": 3.562132364466663
+      },
+      {
+        "product_id": 185,
+        "rank": 5,
+        "score": 3.562132364466663
+      },
+      {
+        "product_id": 54,
+        "rank": 6,
+        "score": 3.562132364466663
+      },
+      {
+        "product_id": 224,
+        "rank": 7,
+        "score": 3.2962159981975496
+      },
+      {
+        "product_id": 3,
+        "rank": 8,
+        "score": 3.0928149779503515
+      },
+      {
+        "product_id": 202,
+        "rank": 9,
+        "score": 3.0672435262326125
+      },
+      {
+        "product_id": 201,
+        "rank": 10,
+        "score": 3.0672435262326125
+      }
+    ],
+    "assessment": {
+      "mandatory_requirements": [
+        {
+          "requirement_id": "R1",
+          "characteristic": "Single-use syringe (Einmalspritze)"
+        },
+        {
+          "requirement_id": "R2",
+          "characteristic": "Volume 10 ml"
+        },
+        {
+          "requirement_id": "R3",
+          "characteristic": "Luer-Lock connection"
+        },
+        {
+          "requirement_id": "R4",
+          "characteristic": "Sterile"
+        }
+      ],
+      "preferences_and_references": [],
+      "products": [
+        {
+          "product_id": 41,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: Omnifix® NRFit® Dreiteilige Einmalspritze mit NRFit®-Steck-Ansatz",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly includes 'Einmalspritze'.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Größe: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Size is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "NRFit®-Steck-Ansatz",
+              "status": "CONTRADICTED",
+              "evidence": "Product has NRFit®-Steck-Ansatz, not Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NO_MATCH: connector is NRFit®-Steck-Ansatz, not Luer-Lock."
+        },
+        {
+          "product_id": 45,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: Omnifix® NRFit® Dreiteilige Einmalspritze mit NRFit®-Lock-Ansatz",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly includes 'Einmalspritze'.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Größe: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Size is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "NRFit®-Lock-Ansatz",
+              "status": "CONTRADICTED",
+              "evidence": "Product has NRFit®-Lock-Ansatz, not Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NO_MATCH: connector is NRFit®-Lock-Ansatz, not Luer-Lock."
+        },
+        {
+          "product_id": 208,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: BD Plastipak™ Spitzen mit BD Luer-Lok™-Ansatz; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": "Is this product a single-use/disposable syringe (Einmalspritze)?"
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Volumen: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Volume is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Anschluss: Luer-Lock",
+              "status": "CONFIRMED",
+              "evidence": "Connection is explicitly listed as Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": "Steril: Ja",
+              "status": "CONFIRMED",
+              "evidence": "Sterility is explicitly listed as 'Ja'.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NEED_CLARIFICATION: 3 confirmed, 0 contradicted, 1 unknown; clarify single-use syringe designation."
+        },
+        {
+          "product_id": 11,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: Omnifix® Luer Solo; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Größe: 10 ml, nutzbar bis 12 ml",
+              "status": "CONFIRMED",
+              "evidence": "Size is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Luer Solo",
+              "status": "CONTRADICTED",
+              "evidence": "Product name specifies 'Luer Solo', not 'Luer-Lock'; no Luer-Lock connection listed.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NO_MATCH: connector is Luer Solo, not Luer-Lock."
+        },
+        {
+          "product_id": 185,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: BD Discardit™ II Spritze; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": "Is this product a single-use/disposable syringe (Einmalspritze)?"
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Volumen: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Volume is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Ansatz: exzentrisch; no Luer-Lock specified",
+              "status": "UNKNOWN",
+              "evidence": "Luer-Lock connection is not specified.",
+              "clarification_question": "Does this product have a Luer-Lock connection?"
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": "Is this product sterile?"
+            }
+          ],
+          "summary": "NEED_CLARIFICATION: 1 confirmed, 0 contradicted, 3 unknown; clarify single-use designation, Luer-Lock connection, and sterility."
+        },
+        {
+          "product_id": 54,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: Exadoral® Spritzen mit oralem Ansatz; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Größe: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Size is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Oraler Ansatz, zentrisch",
+              "status": "CONTRADICTED",
+              "evidence": "Product has oral connector, not Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NO_MATCH: connector is oraler Ansatz, not Luer-Lock."
+        },
+        {
+          "product_id": 224,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: BD Oralspritzen mit BD UniVia-Ansatz, nicht steril; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Volumen: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Volume is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "BD UniVia-Ansatz",
+              "status": "CONTRADICTED",
+              "evidence": "Product has UniVia connector, not Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": "nicht steril",
+              "status": "CONTRADICTED",
+              "evidence": "Product is explicitly stated as not sterile.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NO_MATCH: connector is UniVia-Ansatz and product is not sterile."
+        },
+        {
+          "product_id": 3,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: Injekt® Luer Lock Solo; attributes mention Spritzenzylinder/Spritzenkolben, but no 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": "Is this product a single-use/disposable syringe (Einmalspritze)?"
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Größe: 10 ml, nutzbar bis 12 ml",
+              "status": "CONFIRMED",
+              "evidence": "Size is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Anschluss: Luer-Lock",
+              "status": "CONFIRMED",
+              "evidence": "Connection is explicitly listed as Luer-Lock.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": "Einzeln steril verpackt",
+              "status": "CONFIRMED",
+              "evidence": "Sterility is explicitly stated as individually sterile packed.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "NEED_CLARIFICATION: 3 confirmed, 0 contradicted, 1 unknown; clarify single-use syringe designation."
+        },
+        {
+          "product_id": 202,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: BD Emerald™ Spitzen mit Luer-Ansatz; second extraction 'BD EMERALD SPRITZE 10ML'; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": "Is this product a single-use/disposable syringe (Einmalspritze)?"
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Volumen: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Volume is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Luer-Ansatz",
+              "status": "UNKNOWN",
+              "evidence": "Only 'Luer-Ansatz' specified; Luer-Lock is not confirmed.",
+              "clarification_question": "Does this product have a Luer-Lock connection, or is it a Luer-Slip/Luer-Ansatz?"
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": "Is this product sterile?"
+            }
+          ],
+          "summary": "NEED_CLARIFICATION: 1 confirmed, 0 contradicted, 3 unknown; clarify single-use designation, Luer-Lock connection, and sterility."
+        },
+        {
+          "product_id": 201,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Product name: BD Emerald™ Spitzen mit Luer-Ansatz; second extraction 'BD EMERALD SPRITZE 10ML'; no explicit 'Einmalspritze'",
+              "status": "UNKNOWN",
+              "evidence": "No explicit single-use syringe designation in extracted data.",
+              "clarification_question": "Is this product a single-use/disposable syringe (Einmalspritze)?"
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Volumen: 10 ml",
+              "status": "CONFIRMED",
+              "evidence": "Volume is explicitly listed as 10 ml.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Luer-Ansatz",
+              "status": "UNKNOWN",
+              "evidence": "Only 'Luer-Ansatz' specified; Luer-Lock is not confirmed.",
+              "clarification_question": "Does this product have a Luer-Lock connection, or is it a Luer-Slip/Luer-Ansatz?"
+            },
+            {
+              "requirement_id": "R4",
+              "available_characteristic": null,
+              "status": "UNKNOWN",
+              "evidence": "No sterility information in extracted data.",
+              "clarification_question": "Is this product sterile?"
+            }
+          ],
+          "summary": "NEED_CLARIFICATION: 1 confirmed, 0 contradicted, 3 unknown; clarify single-use designation, Luer-Lock connection, and sterility."
+        }
+      ]
+    },
+    "initial_groups": {
+      "MATCH": [],
+      "NEED_CLARIFICATION": [
+        208,
+        185,
+        3,
+        202,
+        201
+      ],
+      "NO_MATCH": [
+        41,
+        45,
+        11,
+        54,
+        224
+      ]
+    }
+  },
+  {
+    "hospital_query": "Kanüle Sterican 0,8 × 40 mm",
+    "ranked": [
+      {
+        "product_id": 93,
+        "rank": 1,
+        "score": 4.909586595414487
+      },
+      {
+        "product_id": 172,
+        "rank": 2,
+        "score": 4.909586595414487
+      },
+      {
+        "product_id": 155,
+        "rank": 3,
+        "score": 4.271799317603402
+      },
+      {
+        "product_id": 125,
+        "rank": 4,
+        "score": 4.271799317603402
+      },
+      {
+        "product_id": 163,
+        "rank": 5,
+        "score": 3.575146995024673
+      },
+      {
+        "product_id": 171,
+        "rank": 6,
+        "score": 2.887242090870892
+      },
+      {
+        "product_id": 92,
+        "rank": 7,
+        "score": 2.887242090870892
+      },
+      {
+        "product_id": 94,
+        "rank": 8,
+        "score": 2.887242090870892
+      },
+      {
+        "product_id": 174,
+        "rank": 9,
+        "score": 2.887242090870892
+      },
+      {
+        "product_id": 173,
+        "rank": 10,
+        "score": 2.6866790940680647
+      }
+    ],
+    "assessment": {
+      "mandatory_requirements": [
+        {
+          "requirement_id": "R1",
+          "characteristic": "Product type: Kanüle (cannula)"
+        },
+        {
+          "requirement_id": "R2",
+          "characteristic": "Outer diameter: 0.8 mm"
+        },
+        {
+          "requirement_id": "R3",
+          "characteristic": "Length: 40 mm"
+        }
+      ],
+      "preferences_and_references": [
+        "Sterican® brand reference"
+      ],
+      "products": [
+        {
+          "product_id": 93,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Sterican® 21 G x 1 ½ \"",
+              "status": "CONFIRMED",
+              "evidence": "Cannula-specific attributes (gauge, outer/inner diameter, bevel) indicate a cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,80 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,80 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "40 mm",
+              "status": "CONFIRMED",
+              "evidence": "Length listed as 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "All requested characteristics confirmed: cannula, 0.8 mm outer diameter, 40 mm length."
+        },
+        {
+          "product_id": 172,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD Microlance™ Injektionskanülen",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies an injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "40 mm",
+              "status": "CONFIRMED",
+              "evidence": "Length listed as 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "All requested characteristics confirmed: cannula, 0.8 mm outer diameter, 40 mm length."
+        },
+        {
+          "product_id": 155,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD Eclipse™ Sicherheitsinjektionskanüle mit SmartSlip™-Technologie",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies a safety injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "40 mm",
+              "status": "CONFIRMED",
+              "evidence": "Length listed as 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "All requested characteristics confirmed: cannula, 0.8 mm outer diameter, 40 mm length."
+        },
+        {
+          "product_id": 125,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Sterican® Safety Einmalkanülen",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies a single-use cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,80 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,80 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "40 mm",
+              "status": "CONFIRMED",
+              "evidence": "Length listed as 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "All requested characteristics confirmed: cannula, 0.8 mm outer diameter, 40 mm length."
+        },
+        {
+          "product_id": 163,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD SafetyGlide™ Sicherheitsinjektionskanüle mit Activation-Assist™-Technologie",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies a safety injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "40 mm",
+              "status": "CONFIRMED",
+              "evidence": "Length listed as 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "All requested characteristics confirmed: cannula, 0.8 mm outer diameter, 40 mm length."
+        },
+        {
+          "product_id": 171,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD Microlance™ Injektionskanülen",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies an injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "50 mm",
+              "status": "CONTRADICTED",
+              "evidence": "Length listed as 50 mm, not the required 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Length is 50 mm, contradicting the required 40 mm."
+        },
+        {
+          "product_id": 92,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Sterican® 21 G x 1 \"",
+              "status": "CONFIRMED",
+              "evidence": "Cannula-specific attributes (gauge, outer/inner diameter, bevel) indicate a cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,80 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,80 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "25 mm",
+              "status": "CONTRADICTED",
+              "evidence": "Length listed as 25 mm, not the required 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Length is 25 mm, contradicting the required 40 mm."
+        },
+        {
+          "product_id": 94,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Sterican® 21 G x 2 \"",
+              "status": "CONFIRMED",
+              "evidence": "Cannula-specific attributes (gauge, outer/inner diameter, bevel) indicate a cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,80 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,80 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "50 mm",
+              "status": "CONTRADICTED",
+              "evidence": "Length listed as 50 mm, not the required 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Length is 50 mm, contradicting the required 40 mm."
+        },
+        {
+          "product_id": 174,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD Microlance™ Injektionskanülen",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies an injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "16 mm",
+              "status": "CONTRADICTED",
+              "evidence": "Length listed as 16 mm, not the required 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Length is 16 mm, contradicting the required 40 mm."
+        },
+        {
+          "product_id": 173,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "BD Microlance™ Injektionskanülen",
+              "status": "CONFIRMED",
+              "evidence": "Product name explicitly identifies an injection cannula.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "0,8 mm",
+              "status": "CONFIRMED",
+              "evidence": "Outer diameter listed as 0,8 mm.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "25 mm",
+              "status": "CONTRADICTED",
+              "evidence": "Length listed as 25 mm, not the required 40 mm.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Length is 25 mm, contradicting the required 40 mm."
+        }
+      ]
+    },
+    "initial_groups": {
+      "MATCH": [
+        93,
+        172,
+        155,
+        125,
+        163
+      ],
+      "NEED_CLARIFICATION": [],
+      "NO_MATCH": [
+        171,
+        92,
+        94,
+        174,
+        173
+      ]
+    }
+  },
+  {
+    "hospital_query": "Nitrilhandschuh Sensicare Ice blau L",
+    "ranked": [
+      {
+        "product_id": 1,
+        "rank": 1,
+        "score": 0.0
+      },
+      {
+        "product_id": 2,
+        "rank": 2,
+        "score": 0.0
+      },
+      {
+        "product_id": 3,
+        "rank": 3,
+        "score": 0.0
+      },
+      {
+        "product_id": 4,
+        "rank": 4,
+        "score": 0.0
+      },
+      {
+        "product_id": 5,
+        "rank": 5,
+        "score": 0.0
+      },
+      {
+        "product_id": 6,
+        "rank": 6,
+        "score": 0.0
+      },
+      {
+        "product_id": 7,
+        "rank": 7,
+        "score": 0.0
+      },
+      {
+        "product_id": 8,
+        "rank": 8,
+        "score": 0.0
+      },
+      {
+        "product_id": 9,
+        "rank": 9,
+        "score": 0.0
+      },
+      {
+        "product_id": 10,
+        "rank": 10,
+        "score": 0.0
+      }
+    ],
+    "assessment": {
+      "mandatory_requirements": [
+        {
+          "requirement_id": "R1",
+          "characteristic": "Product type: nitrile glove"
+        },
+        {
+          "requirement_id": "R2",
+          "characteristic": "Color: blue"
+        },
+        {
+          "requirement_id": "R3",
+          "characteristic": "Size: L"
+        }
+      ],
+      "preferences_and_references": [
+        "Sensicare Ice"
+      ],
+      "products": [
+        {
+          "product_id": 1,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt® Luer Lock Solo syringe, 2 ml, Luer-Lock, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 2 ml (usable to 3 ml); no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 2,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt® Luer Lock Solo syringe, 5 ml, Luer-Lock, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 5 ml (usable to 6 ml); no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 3,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt® Luer Lock Solo syringe, 10 ml, Luer-Lock, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 10 ml (usable to 12 ml); no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 4,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt® Luer Lock Solo syringe, 20 ml, Luer-Lock, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 20 ml (usable to 24 ml); no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 5,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt®-F Luer Solo syringe, 1 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 1 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 6,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt®-H Luer Solo syringe, 1 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 1 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 7,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt®-H Luer Solo syringe, 1 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 1 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 8,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Injekt®-H Luer Duo syringe, 1 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "Transparent cylinder, green plunger, black graduation; no blue glove color",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe and is not blue; it has transparent/green/black components.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 1 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 9,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Omnifix® Luer Solo syringe, 3 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "No blue color specified; product is a syringe, not a blue glove",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a blue glove; no blue color is present.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 3 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        },
+        {
+          "product_id": 10,
+          "assessments": [
+            {
+              "requirement_id": "R1",
+              "available_characteristic": "Omnifix® Luer Solo syringe, 5 ml, Luer, polypropylene/polyethylene",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a nitrile glove.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R2",
+              "available_characteristic": "No blue color specified; product is a syringe, not a blue glove",
+              "status": "CONTRADICTED",
+              "evidence": "Product is a syringe, not a blue glove; no blue color is present.",
+              "clarification_question": null
+            },
+            {
+              "requirement_id": "R3",
+              "available_characteristic": "Syringe volume size 5 ml; no glove size L",
+              "status": "CONTRADICTED",
+              "evidence": "Product size is a syringe volume, not a glove size L.",
+              "clarification_question": null
+            }
+          ],
+          "summary": "Product is a syringe, not a nitrile glove; all mandatory requirements are contradicted."
+        }
+      ]
+    },
+    "initial_groups": {
+      "MATCH": [],
+      "NEED_CLARIFICATION": [],
+      "NO_MATCH": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+]

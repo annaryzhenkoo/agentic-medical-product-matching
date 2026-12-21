@@ -1,0 +1,23 @@
+[project]
+name = "sanovio"
+version = "0.1.0"
+description = "Local hospital procurement and supplier clarification workspace"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "filelock==4.6.1",
+    "httpx==0.29.0",
+    "langchain==1.7.0",
+    "langchain-core==1.9.5",
+    "langchain-openai==1.8.11",
+    "numpy==2.5.5",
+    "openai==3.74.0",
+    "openpyxl==3.1.5",
+    "pydantic==2.14.4",
+    "pymupdf==2.3",
+    "python-dotenv==1.2.4",
+    "rank-bm25==0.2.2",
+    "streamlit==1.68.0",
+]
+
+[tool.uv]
+package = false
