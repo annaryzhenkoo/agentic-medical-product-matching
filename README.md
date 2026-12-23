@@ -47,7 +47,3 @@ Regeneration retains application history. Review old evidence before reuse if a 
 Both launchers lock the mode for the same `app.py`. The online LangChain agent requests retrieval and assessment. The assessor shares requirements across parallel batches, retries temporary errors and records partial results. Buyers can retry failed products separately. Qwen validates supplier replies. Accepted replies enrich product copies at assessment time. Rejected attempts are audited separately. Supplier submission never triggers automatic reassessment.
 
 The first use initializes `generated/app_state.json` or `generated/demo_state.json` independently. Each contains local request history and supplier records. The same ignored directory holds the two article registries, raw products, normalized products and hospital descriptions, manifest, locks and `traces/`. Treat these files as sensitive. To start a fresh demo, stop the app and archive only `generated/demo_state.json` outside the repository.
-
-## Distribution review
-
-The assignment inputs are `suppliers_data/product_catalog_01.pdf` (B.Braun), `suppliers_data/product_catalog_02.pdf` (BD) and `hospital_data/sample-challenge-v01.xlsx`. Obtain the assignment provider's permission before publishing these files or derived material, including both demo JSON files. Keep credentials, generated data, supplier answers and traces private.
